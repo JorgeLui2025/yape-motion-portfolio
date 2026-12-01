@@ -1,1 +1,1 @@
-primer texto del archivo 2
+segundo texto del archivo 2
